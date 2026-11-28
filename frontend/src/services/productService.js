@@ -1,7 +1,7 @@
 import { PRODUCTS } from "../data/products";
 import { api, hasApi } from "./api.js";
 
-// Small delay to behave like a real API (and to test loading states)
+
 const delay = (ms = 120) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export async function getProducts() {

@@ -15,7 +15,10 @@ async function start() {
       );
     });
   } catch (err) {
-    console.error("Failed to start server:", err);
+    console.error("Failed to start server:");
+console.dir(err, { depth: 10 });
+console.dir(err.cause, { depth: 10 });
+console.dir(err.cause?.cause, { depth: 10 });
     process.exit(1);
   }
 }
